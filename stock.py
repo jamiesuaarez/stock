@@ -3,7 +3,40 @@ import json, os, urllib.request
 # Agrega o quita enlaces aquí
 PRODUCTOS = [
     "https://www.harmony-plants.com/products/alocasia-silver-dragon-variegata",
-    "https://www.harmony-plants.com/products/alocasia-frydek-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-amazonica-variegata-sektorial",
+    "https://www.harmony-plants.com/en/products/alocasia-wentii-albo-pink-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-black-velvet-pink-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-dragon-scale-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-jacklyn",
+    "https://www.harmony-plants.com/en/products/alocasia-polly-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-lauterbachiana-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-melo-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-polly-aurea",
+    "https://www.harmony-plants.com/en/products/alocasia-ninja-variegata-1",
+    "https://www.harmony-plants.com/en/products/alocasia-antoro-velvet",
+    "https://www.harmony-plants.com/en/products/alocasia-bambino-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-nobilis-pink-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-purple-veins",
+    "https://www.harmony-plants.com/en/products/alocasia-heart-baloon",
+    "https://www.harmony-plants.com/en/products/alocasia-dragon-scale-variegata-large",
+    "https://www.harmony-plants.com/en/products/alocasia-cuprea-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-loco",
+    "https://www.harmony-plants.com/en/products/alocasia-ninja-mint-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-longiloba-purple",
+    "https://www.harmony-plants.com/en/products/alocasia-bambino-aurea",
+    "https://www.harmony-plants.com/en/products/alocasia-azlanii",
+    "https://www.harmony-plants.com/en/products/alocasia-azlanii-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-maharani-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-zebrina-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-sabrina-albo-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-zebrina-mint-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-black-stam-variegata-b-ware",
+    "https://www.harmony-plants.com/en/products/alocasia-sinuata-albo-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-dragon-scale-splash-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-scalprum-aurea-variegata",
+    "https://www.harmony-plants.com/en/products/alocasia-wentii-variegata-pink-frekkels",
+    "https://www.harmony-plants.com/en/products/alocasia-venom-aurea"
+    
 ]
 ARCHIVO = "estado.json"
 
