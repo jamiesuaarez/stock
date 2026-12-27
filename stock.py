@@ -35,7 +35,12 @@ PRODUCTOS = [
     "https://www.harmony-plants.com/en/products/alocasia-dragon-scale-splash-variegata",
     "https://www.harmony-plants.com/en/products/alocasia-scalprum-aurea-variegata",
     "https://www.harmony-plants.com/en/products/alocasia-wentii-variegata-pink-frekkels",
-    "https://www.harmony-plants.com/en/products/alocasia-venom-aurea"
+    "https://www.harmony-plants.com/en/products/alocasia-venom-aurea",
+    "https://www.harmony-plants.com/en/products/begonia-maculata-pink-variegata-low-variegata",
+    "https://www.harmony-plants.com/en/products/begonia-maculata-pink-variegata-high-variegata-with-2-leafes",
+    "https://www.harmony-plants.com/en/products/begonia-maculata-pink-variegata-high-variegata",
+    "https://www.harmony-plants.com/en/products/begonia-snowcap-pink-variegata",
+    "https://www.harmony-plants.com/en/products/begonia-pink-lady"
     
 ]
 ARCHIVO = "estado.json"
